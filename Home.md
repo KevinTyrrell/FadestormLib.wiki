@@ -45,6 +45,7 @@ If the computed value is a constant, use [`put_default(tbl, key, default_value)`
 Constructs a set of specified values  
 
 Each key of the set is associated with `true`.
+`nil` elements are ignored from the set.
 
 | Parameter |   Type  | Description | Requirement |
 | --- | --- | --- | --- |
