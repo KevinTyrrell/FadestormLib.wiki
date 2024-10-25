@@ -17,7 +17,7 @@ Constructs a read-only view into a table
 ### `put_default(tbl, key, default_value)`
 Fetches the key’s value, or sets and returns a default value if absent  
 
-If default value is dynamic, use [`put_compute(tbl, key, computer)`](#put_defaulttbl-key-computer).
+If default value is dynamic, use [`put_compute(tbl, key, computer)`](#put_computetbl-key-computer).
 
 | Parameter |   Type  | Description | Requirement |
 | --- | --- | --- | --- |
