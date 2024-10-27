@@ -1,5 +1,5 @@
 
-## Table class
+## `Table` class
 #### [Read-only](#read_onlyprivate-meta_methods) utility class for modifying or creating tables
 
 ### `read_only(private, meta_methods)`
